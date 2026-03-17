@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Услуги клиники Медика+: терапия, кардиология, эндокринология, гастроэнтерология и другие направления. Цены, описание услуг, онлайн-запись.">
+    <meta name="keywords" content="медицинские услуги москва, терапевт, кардиолог, эндокринолог, анализы, узи, диагностика">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    <title>Услуги | Медика+ | Клиника доказательной медицины</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">
+                    <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
+                    <span class="logo__text">Медика+</span>
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="uslugi.html" class="nav__link nav__link--active">Услуги</a>
+                    <a href="vrachi.html" class="nav__link">Врачи</a>
+                    <a href="o-nas.html" class="nav__link">О нас</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary" onclick="openModal()">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">Наши услуги</h1>
+            <p class="page-header__subtitle">Полный спектр медицинских услуг с использованием современного оборудования и методов доказательной медицины</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="services__grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Терапия</h3>
+                        <div class="service-card__price">от 2 500 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Первичный приём терапевта</li>
+                        <li>Повторный приём терапевта</li>
+                        <li>Диагностика и лечение ОРВИ</li>
+                        <li>Ведение хронических заболеваний</li>
+                        <li>Профилактические осмотры</li>
+                        <li>Выдача справок и больничных</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Кардиология</h3>
+                        <div class="service-card__price">от 3 500 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Консультация кардиолога</li>
+                        <li>ЭКГ с расшифровкой</li>
+                        <li>Холтеровское мониторирование</li>
+                        <li>Эхокардиография (УЗИ сердца)</li>
+                        <li>Подбор терапии гипертонии</li>
+                        <li>Профилактика сердечно-сосудистых заболеваний</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Эндокринология</h3>
+                        <div class="service-card__price">от 3 000 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Приём эндокринолога</li>
+                        <li>Диагностика сахарного диабета</li>
+                        <li>Лечение заболеваний щитовидной железы</li>
+                        <li>Коррекция гормональных нарушений</li>
+                        <li>УЗИ щитовидной железы</li>
+                        <li>Подбор инсулинотерапии</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Гастроэнтерология</h3>
+                        <div class="service-card__price">от 3 200 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Консультация гастроэнтеролога</li>
+                        <li>Гастроскопия (ФГДС)</li>
+                        <li>УЗИ органов брюшной полости</li>
+                        <li>Диагностика Helicobacter pylori</li>
+                        <li>Лечение гастрита и язвенной болезни</li>
+                        <li>Диетотерапия</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Неврология</h3>
+                        <div class="service-card__price">от 3 000 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Приём невролога</li>
+                        <li>Лечение головных болей и мигрени</li>
+                        <li>Диагностика остеохондроза</li>
+                        <li>Лечение невралгий</li>
+                        <li>Реабилитация после инсульта</li>
+                        <li>Электронейромиография</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Дерматология</h3>
+                        <div class="service-card__price">от 2 800 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Консультация дерматолога</li>
+                        <li>Дерматоскопия новообразований</li>
+                        <li>Лечение акне и розацеа</li>
+                        <li>Удаление папиллом и бородавок</li>
+                        <li>Лечение грибковых заболеваний</li>
+                        <li>Косметологические процедуры</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Гинекология</h3>
+                        <div class="service-card__price">от 3 500 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Приём гинеколога</li>
+                        <li>УЗИ органов малого таза</li>
+                        <li>Кольпоскопия</li>
+                        <li>Взятие мазков и анализов</li>
+                        <li>Подбор контрацепции</li>
+                        <li>Ведение беременности</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Урология</h3>
+                        <div class="service-card__price">от 3 200 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Консультация уролога</li>
+                        <li>УЗИ мочеполовой системы</li>
+                        <li>Лечение простатита</li>
+                        <li>Диагностика мочекаменной болезни</li>
+                        <li>Лечение цистита и пиелонефрита</li>
+                        <li>Урологические анализы</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 9 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Лабораторная диагностика</h3>
+                        <div class="service-card__price">от 500 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Общий анализ крови</li>
+                        <li>Биохимический анализ крови</li>
+                        <li>Гормональные исследования</li>
+                        <li>Онкомаркеры</li>
+                        <li>Анализы на инфекции</li>
+                        <li>Результаты в день обращения</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+
+                <!-- Service Card 10 -->
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <h3 class="service-card__title">Комплексные программы</h3>
+                        <div class="service-card__price">от 15 000 ₽</div>
+                    </div>
+                    <ul class="service-card__list">
+                        <li>Чекап "Базовый" (мужской/женский)</li>
+                        <li>Чекап "Расширенный"</li>
+                        <li>Программа "Здоровое сердце"</li>
+                        <li>Программа "Антистресс"</li>
+                        <li>Диспансеризация</li>
+                        <li>Скидка до 20% на комплексы</li>
+                    </ul>
+                    <button class="btn btn--primary btn--full" onclick="openModal()">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Не нашли нужную услугу?</h2>
+                <p class="cta__text">Позвоните нам или оставьте заявку, и мы подберём для вас оптимальное решение</p>
+                <div class="cta__buttons">
+                    <button class="btn btn--primary" onclick="openModal()">Записаться на приём</button>
+                    <a href="tel:+74951234567" class="btn btn--secondary">Позвонить</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal__overlay" onclick="closeModal()"></div>
+        <div class="modal__content">
+            <button class="modal__close" onclick="closeModal()">&times;</button>
+            <h2 class="modal__title">Записаться на приём</h2>
+            <form class="appointment-form" onsubmit="handleSubmit(event)">
+                <input type="text" class="form__input" placeholder="Ваше имя" required>
+                <input type="tel" class="form__input" placeholder="Телефон" required>
+                <input type="email" class="form__input" placeholder="Email">
+                <textarea class="form__textarea" placeholder="Комментарий" rows="3"></textarea>
+                <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__column">
+                    <a href="index.html" class="footer__logo">
+                        <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="footer__logo-image">
+                        <span class="footer__logo-text">Медика+</span>
+                    </a>
+                    <p class="footer__description">Клиника доказательной медицины. Забота о вашем здоровье с 2016 года.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" class="footer__social-link" aria-label="Telegram">TG</a>
+                        <a href="#" class="footer__social-link" aria-label="WhatsApp">WA</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="uslugi.html">Услуги</a></li>
+                        <li><a href="vrachi.html">Врачи</a></li>
+                        <li><a href="o-nas.html">О нас</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Услуги</h3>
+                    <ul class="footer__links">
+                        <li><a href="uslugi.html">Терапия</a></li>
+                        <li><a href="uslugi.html">Кардиология</a></li>
+                        <li><a href="uslugi.html">Эндокринология</a></li>
+                        <li><a href="uslugi.html">Лабораторная диагностика</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>
+                            <img src="desigh/02_Assets/Icons/mark.svg" alt="" class="footer__icon">
+                            <span>г. Москва, ул. Примерная д. 123</span>
+                        </li>
+                        <li>
+                            <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="footer__icon">
+                            <span>Ежедневно: 8:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@medikaplus.ru">info@medikaplus.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2016-2026 Медика+. Все права защищены.</p>
+                <p class="footer__legal">Лицензия № ЛО-77-01-020123 от 15.03.2016</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

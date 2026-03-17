@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Медика+ — клиника доказательной медицины в Москве. 10 лет опыта, 50+ врачей, собственная лаборатория. Запись онлайн 24/7. ☎ +7 (495) 123-45-67">
+    <meta name="keywords" content="клиника москва, медицинский центр, врачи москва, анализы, диагностика, лечение, доказательная медицина">
+    <meta name="author" content="Медика+">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Медика+ | Клиника доказательной медицины">
+    <meta property="og:description" content="10 лет опыта, 50+ врачей, собственная лаборатория. Запись онлайн 24/7">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://medikaplus.ru">
+    <meta property="og:image" content="desigh/02_Assets/doctor/doctors.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    
+    <title>Медика+ | Клиника доказательной медицины в Москве</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">
+                    <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
+                    <span class="logo__text">Медика+</span>
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link nav__link--active">Главная</a>
+                    <a href="uslugi.html" class="nav__link">Услуги</a>
+                    <a href="vrachi.html" class="nav__link">Врачи</a>
+                    <a href="o-nas.html" class="nav__link">О нас</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary" onclick="openModal()">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">Забота, которая работает на опережение</h1>
+                    <p class="hero__subtitle">10 лет доказательной медицины • 50+ врачей • Собственная лаборатория</p>
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary" onclick="openModal()">Записаться онлайн</button>
+                        <a href="uslugi.html" class="btn btn--secondary">Наши Услуги</a>
+                    </div>
+                    <div class="hero__features">
+                        <div class="hero__feature">
+                            <img src="desigh/02_Assets/Icons/documebt.svg" alt="" class="hero__feature-icon">
+                            <span>Лицензия минздрава</span>
+                        </div>
+                        <div class="hero__feature">
+                            <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="hero__feature-icon">
+                            <span>Приём в день обращения</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="desigh/02_Assets/doctor/doctors.png" alt="Команда врачей Медика+" class="hero__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stats__item">
+                    <div class="stats__number">10 000+</div>
+                    <div class="stats__label">Довольных пациентов</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number">50+</div>
+                    <div class="stats__label">Врачей - специалистов</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number">10 лет</div>
+                    <div class="stats__label">Успешной работы</div>
+                </div>
+            </div>
+            <div class="stats__info">
+                <div class="stats__info-item">
+                    <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="stats__info-icon">
+                    <span>Работаем ежедневно 8:00 - 21:00</span>
+                </div>
+                <div class="stats__info-item">
+                    <img src="desigh/02_Assets/Icons/mark.svg" alt="" class="stats__info-icon">
+                    <span>г. Москва, ул. Примерная д. 123</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="services-preview">
+        <div class="container">
+            <h2 class="section__title">Популярные услуги</h2>
+            <p class="section__subtitle">Наиболее востребованные направления медицинской помощи</p>
+            <div class="services-preview__grid">
+                <a href="uslugi.html" class="service-preview-card">
+                    <div class="service-preview-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="service-preview-card__title">Терапия</h3>
+                    <p class="service-preview-card__text">Диагностика и лечение общих заболеваний, профилактические осмотры</p>
+                    <span class="service-preview-card__price">от 2 500 ₽</span>
+                </a>
+                <a href="uslugi.html" class="service-preview-card">
+                    <div class="service-preview-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="service-preview-card__title">Кардиология</h3>
+                    <p class="service-preview-card__text">ЭКГ, УЗИ сердца, лечение сердечно-сосудистых заболеваний</p>
+                    <span class="service-preview-card__price">от 3 500 ₽</span>
+                </a>
+                <a href="uslugi.html" class="service-preview-card">
+                    <div class="service-preview-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="service-preview-card__title">Лабораторная диагностика</h3>
+                    <p class="service-preview-card__text">Полный спектр анализов, результаты в день обращения</p>
+                    <span class="service-preview-card__price">от 500 ₽</span>
+                </a>
+                <a href="uslugi.html" class="service-preview-card">
+                    <div class="service-preview-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="service-preview-card__title">Гастроэнтерология</h3>
+                    <p class="service-preview-card__text">ФГДС, УЗИ брюшной полости, лечение ЖКТ</p>
+                    <span class="service-preview-card__price">от 3 200 ₽</span>
+                </a>
+            </div>
+            <div class="services-preview__footer">
+                <a href="uslugi.html" class="btn btn--primary">Все услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают Медика+</h2>
+            <div class="why-us__grid">
+                <div class="why-us-card">
+                    <div class="why-us-card__number">01</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/documebt.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Доказательная медицина</h3>
+                    <p class="why-us-card__text">Применяем только методы с подтверждённой эффективностью</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-card__number">02</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Опытные специалисты</h3>
+                    <p class="why-us-card__text">Врачи высшей категории со стажем от 10 лет</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-card__number">03</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/clock.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Без очередей</h3>
+                    <p class="why-us-card__text">Приём строго по записи в удобное время</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-card__number">04</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/mark.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Собственная лаборатория</h3>
+                    <p class="why-us-card__text">Результаты анализов в день обращения</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-card__number">05</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star4.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Современное оборудование</h3>
+                    <p class="why-us-card__text">Диагностика на аппаратах экспертного класса</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-card__number">06</div>
+                    <div class="why-us-card__icon">
+                        <img src="desigh/02_Assets/Icons/documebt.svg" alt="">
+                    </div>
+                    <h3 class="why-us-card__title">Прозрачные цены</h3>
+                    <p class="why-us-card__text">Никаких скрытых платежей и доплат</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Preview Section -->
+    <section class="doctors-preview">
+        <div class="container">
+            <h2 class="section__title">Наши врачи</h2>
+            <p class="section__subtitle">Команда профессионалов с многолетним опытом</p>
+            <div class="doctors-preview__grid">
+                <div class="doctor-preview-card">
+                    <div class="doctor-preview-card__image">
+                        <img src="desigh/02_Assets/doctor/1.jpg" alt="Иванова Анна Сергеевна">
+                    </div>
+                    <div class="doctor-preview-card__content">
+                        <h3 class="doctor-preview-card__name">Иванова Анна Сергеевна</h3>
+                        <p class="doctor-preview-card__specialty">Терапевт, кардиолог</p>
+                        <p class="doctor-preview-card__experience">Стаж: 15 лет</p>
+                    </div>
+                </div>
+                <div class="doctor-preview-card">
+                    <div class="doctor-preview-card__image">
+                        <img src="desigh/02_Assets/doctor/2.jpg" alt="Петров Михаил Александрович">
+                    </div>
+                    <div class="doctor-preview-card__content">
+                        <h3 class="doctor-preview-card__name">Петров Михаил Александрович</h3>
+                        <p class="doctor-preview-card__specialty">Гастроэнтеролог</p>
+                        <p class="doctor-preview-card__experience">Стаж: 12 лет</p>
+                    </div>
+                </div>
+                <div class="doctor-preview-card">
+                    <div class="doctor-preview-card__image">
+                        <img src="desigh/02_Assets/doctor/3.jpg" alt="Смирнова Елена Викторовна">
+                    </div>
+                    <div class="doctor-preview-card__content">
+                        <h3 class="doctor-preview-card__name">Смирнова Елена Викторовна</h3>
+                        <p class="doctor-preview-card__specialty">Эндокринолог</p>
+                        <p class="doctor-preview-card__experience">Стаж: 18 лет</p>
+                    </div>
+                </div>
+                <div class="doctor-preview-card">
+                    <div class="doctor-preview-card__image">
+                        <img src="desigh/02_Assets/doctor/4.jpg" alt="Козлов Дмитрий Игоревич">
+                    </div>
+                    <div class="doctor-preview-card__content">
+                        <h3 class="doctor-preview-card__name">Козлов Дмитрий Игоревич</h3>
+                        <p class="doctor-preview-card__specialty">Невролог</p>
+                        <p class="doctor-preview-card__experience">Стаж: 10 лет</p>
+                    </div>
+                </div>
+            </div>
+            <div class="doctors-preview__footer">
+                <a href="vrachi.html" class="btn btn--secondary">Все врачи</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section__title">Как мы работаем</h2>
+            <p class="section__subtitle">Простой путь к вашему здоровью</p>
+            <div class="how-it-works__grid">
+                <div class="step-card">
+                    <div class="step-card__number">1</div>
+                    <h3 class="step-card__title">Запись на приём</h3>
+                    <p class="step-card__text">Выберите удобное время онлайн или по телефону</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-card__number">2</div>
+                    <h3 class="step-card__title">Консультация врача</h3>
+                    <p class="step-card__text">Подробный осмотр и сбор анамнеза</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-card__number">3</div>
+                    <h3 class="step-card__title">Диагностика</h3>
+                    <p class="step-card__text">Необходимые анализы и обследования</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-card__number">4</div>
+                    <h3 class="step-card__title">План лечения</h3>
+                    <p class="step-card__text">Индивидуальная программа терапии</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section__title">Отзывы наших пациентов</h2>
+            <p class="section__subtitle">Что говорят о нас те, кто уже доверил нам своё здоровье</p>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="5 звезд">
+                    </div>
+                    <p class="review-card__text">Проходила чекап в клинике. Очень понравилось отношение врачей и современный подход. Теперь только сюда!</p>
+                    <p class="review-card__author">Мария К., пациент с 2025 года</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="5 звезд">
+                    </div>
+                    <p class="review-card__text">Делала имплантацию у Михаила Соколова. Результат превзошёл ожидания! Профессиональный подход и внимательное отношение.</p>
+                    <p class="review-card__author">Елена В., имплантация зубов</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="5 звезд">
+                    </div>
+                    <p class="review-card__text">Хожу всей семьёй на чекап. Удобно, что можно записаться онлайн и попасть к врачу в тот же день. Рекомендую!</p>
+                    <p class="review-card__author">Семья Ивановых, чекап</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner Section -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-banner__content">
+                <div class="promo-banner__text">
+                    <span class="promo-banner__label">Специальное предложение</span>
+                    <h2 class="promo-banner__title">Комплексный чекап со скидкой 20%</h2>
+                    <p class="promo-banner__description">
+                        Полное обследование организма: консультации специалистов, лабораторные анализы, 
+                        УЗИ-диагностика и ЭКГ. Узнайте всё о состоянии вашего здоровья за один день.
+                    </p>
+                    <ul class="promo-banner__list">
+                        <li>Приём 5 специалистов</li>
+                        <li>Расширенные анализы крови</li>
+                        <li>УЗИ органов брюшной полости</li>
+                        <li>ЭКГ с расшифровкой</li>
+                    </ul>
+                    <div class="promo-banner__price">
+                        <span class="promo-banner__price-old">18 750 ₽</span>
+                        <span class="promo-banner__price-new">15 000 ₽</span>
+                    </div>
+                    <button class="btn btn--primary" onclick="openModal()">Записаться на чекап</button>
+                </div>
+                <div class="promo-banner__image">
+                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Чекап в Медика+">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal__overlay" onclick="closeModal()"></div>
+        <div class="modal__content">
+            <button class="modal__close" onclick="closeModal()">&times;</button>
+            <h2 class="modal__title">Записаться на приём</h2>
+            <form class="appointment-form" onsubmit="handleSubmit(event)">
+                <input type="text" class="form__input" placeholder="Ваше имя" required>
+                <input type="tel" class="form__input" placeholder="Телефон" required>
+                <input type="email" class="form__input" placeholder="Email">
+                <textarea class="form__textarea" placeholder="Комментарий" rows="3"></textarea>
+                <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__column">
+                    <a href="index.html" class="footer__logo">
+                        <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="footer__logo-image">
+                        <span class="footer__logo-text">Медика+</span>
+                    </a>
+                    <p class="footer__description">Клиника доказательной медицины. Забота о вашем здоровье с 2016 года.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" class="footer__social-link" aria-label="Telegram">TG</a>
+                        <a href="#" class="footer__social-link" aria-label="WhatsApp">WA</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="uslugi.html">Услуги</a></li>
+                        <li><a href="vrachi.html">Врачи</a></li>
+                        <li><a href="o-nas.html">О нас</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Услуги</h3>
+                    <ul class="footer__links">
+                        <li><a href="uslugi.html">Терапия</a></li>
+                        <li><a href="uslugi.html">Кардиология</a></li>
+                        <li><a href="uslugi.html">Эндокринология</a></li>
+                        <li><a href="uslugi.html">Лабораторная диагностика</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>
+                            <img src="desigh/02_Assets/Icons/mark.svg" alt="" class="footer__icon">
+                            <span>г. Москва, ул. Примерная д. 123</span>
+                        </li>
+                        <li>
+                            <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="footer__icon">
+                            <span>Ежедневно: 8:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@medikaplus.ru">info@medikaplus.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2016-2026 Медика+. Все права защищены.</p>
+                <p class="footer__legal">Лицензия № ЛО-77-01-020123 от 15.03.2016</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

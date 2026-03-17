@@ -1,0 +1,31 @@
+{
+  "desktop": {
+    "containerWidth": 1440,
+    "columns": 12,
+    "margin": 120,
+    "gutter": 24,
+    "baselineGrid": 8
+  },
+  "tablet": {
+    "containerWidth": 768,
+    "columns": 8,
+    "margin": 32,
+    "gutter": 16,
+    "baselineGrid": 8
+  },
+  "mobile": {
+    "containerWidth": 375,
+    "columns": 4,
+    "margin": 16,
+    "gutter": 12,
+    "baselineGrid": 8
+  },
+  "spacing": {
+    "xs": 8,
+    "sm": 16,
+    "md": 24,
+    "lg": 40,
+    "xl": 64,
+    "xxl": 80
+  }
+}

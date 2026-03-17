@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="О клинике Медика+: наша миссия, ценности, преимущества. 10 лет на рынке медицинских услуг. Лицензии, сертификаты, контакты.">
+    <meta name="keywords" content="о клинике, медицинский центр москва, лицензия, доказательная медицина, контакты клиники">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    <title>О нас | Медика+ | Клиника доказательной медицины</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">
+                    <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
+                    <span class="logo__text">Медика+</span>
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="uslugi.html" class="nav__link">Услуги</a>
+                    <a href="vrachi.html" class="nav__link">Врачи</a>
+                    <a href="o-nas.html" class="nav__link nav__link--active">О нас</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary" onclick="openModal()">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">О клинике Медика+</h1>
+            <p class="page-header__subtitle">Современная клиника доказательной медицины с 10-летним опытом заботы о вашем здоровье</p>
+        </div>
+    </section>
+
+    <!-- About Intro -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="about-intro__content">
+                <div class="about-intro__text">
+                    <h2 class="about-intro__title">Наша миссия</h2>
+                    <p class="about-intro__description">
+                        Мы создали клинику, где каждый пациент получает качественную медицинскую помощь, основанную на принципах доказательной медицины. 
+                        Наша цель — не просто лечить болезни, а работать на опережение, помогая людям сохранять здоровье на долгие годы.
+                    </p>
+                    <p class="about-intro__description">
+                        За 10 лет работы мы помогли более 10 000 пациентам вернуть здоровье и улучшить качество жизни. 
+                        Наша команда из 50+ высококвалифицированных специалистов использует только современные методы диагностики и лечения, 
+                        подтверждённые международными исследованиями.
+                    </p>
+                </div>
+                <div class="about-intro__image">
+                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Команда Медика+">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values">
+        <div class="container">
+            <h2 class="section__title">Наши ценности</h2>
+            <div class="values__grid">
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Доказательная медицина</h3>
+                    <p class="value-card__text">
+                        Мы применяем только методы лечения, эффективность которых подтверждена международными клиническими исследованиями. 
+                        Никаких устаревших практик и непроверенных методик.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/clock.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Забота о времени</h3>
+                    <p class="value-card__text">
+                        Мы ценим ваше время. Приём строго по записи без очередей, результаты анализов в день обращения, 
+                        возможность онлайн-консультаций и быстрая запись к специалистам.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/documebt.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Прозрачность</h3>
+                    <p class="value-card__text">
+                        Мы подробно объясняем каждый диагноз и план лечения, предоставляем полную информацию о стоимости услуг. 
+                        Никаких скрытых платежей и навязанных процедур.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/mark.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Комфорт и безопасность</h3>
+                    <p class="value-card__text">
+                        Современное оборудование, стерильные кабинеты, комфортные зоны ожидания. 
+                        Мы соблюдаем все стандарты безопасности и санитарные нормы.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star4.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Индивидуальный подход</h3>
+                    <p class="value-card__text">
+                        Каждый пациент уникален. Мы разрабатываем персональные планы лечения и профилактики, 
+                        учитывая особенности организма, образ жизни и пожелания пациента.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">
+                        <img src="desigh/02_Assets/Icons/Star5.svg" alt="">
+                    </div>
+                    <h3 class="value-card__title">Непрерывное развитие</h3>
+                    <p class="value-card__text">
+                        Наши врачи регулярно проходят обучение и повышают квалификацию, следят за новейшими достижениями медицины 
+                        и внедряют передовые технологии в практику.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            <div class="advantages__grid">
+                <div class="advantage-item">
+                    <div class="advantage-item__number">01</div>
+                    <h3 class="advantage-item__title">Собственная лаборатория</h3>
+                    <p class="advantage-item__text">
+                        Полный спектр лабораторных исследований. Результаты анализов готовы в течение нескольких часов. 
+                        Современное оборудование гарантирует точность диагностики.
+                    </p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-item__number">02</div>
+                    <h3 class="advantage-item__title">Команда экспертов</h3>
+                    <p class="advantage-item__text">
+                        Более 50 врачей различных специальностей с опытом работы от 10 лет. 
+                        Кандидаты и доктора медицинских наук, врачи высшей категории.
+                    </p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-item__number">03</div>
+                    <h3 class="advantage-item__title">Современное оборудование</h3>
+                    <p class="advantage-item__text">
+                        Диагностическое оборудование экспертного класса от ведущих мировых производителей. 
+                        Регулярное обновление технической базы.
+                    </p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-item__number">04</div>
+                    <h3 class="advantage-item__title">Комплексные программы</h3>
+                    <p class="advantage-item__text">
+                        Разработанные программы чекапов и диспансеризации для разных возрастных групп. 
+                        Скидки до 20% на комплексные обследования.
+                    </p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-item__number">05</div>
+                    <h3 class="advantage-item__title">Удобное расположение</h3>
+                    <p class="advantage-item__text">
+                        Клиника находится в центре Москвы с удобной транспортной доступностью. 
+                        Бесплатная парковка для пациентов.
+                    </p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-item__number">06</div>
+                    <h3 class="advantage-item__title">Гибкий график работы</h3>
+                    <p class="advantage-item__text">
+                        Работаем ежедневно с 8:00 до 21:00, включая выходные и праздничные дни. 
+                        Возможность записи в удобное для вас время.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Licenses Section -->
+    <section class="licenses">
+        <div class="container">
+            <h2 class="section__title">Лицензии и сертификаты</h2>
+            <p class="licenses__description">
+                Клиника Медика+ имеет все необходимые лицензии и разрешения для осуществления медицинской деятельности. 
+                Наши врачи регулярно подтверждают свою квалификацию и проходят аттестацию.
+            </p>
+            <div class="licenses__info">
+                <div class="licenses__item">
+                    <img src="desigh/02_Assets/Icons/documebt.svg" alt="" class="licenses__icon">
+                    <div class="licenses__text">
+                        <h3>Лицензия Минздрава РФ</h3>
+                        <p>№ ЛО-77-01-020123 от 15.03.2016</p>
+                    </div>
+                </div>
+                <div class="licenses__item">
+                    <img src="desigh/02_Assets/Icons/Star5.svg" alt="" class="licenses__icon">
+                    <div class="licenses__text">
+                        <h3>Сертификат ISO 9001</h3>
+                        <p>Система менеджмента качества</p>
+                    </div>
+                </div>
+                <div class="licenses__item">
+                    <img src="desigh/02_Assets/Icons/Star4.svg" alt="" class="licenses__icon">
+                    <div class="licenses__text">
+                        <h3>Член Ассоциации частных клиник</h3>
+                        <p>Соответствие высоким стандартам</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info">
+        <div class="container">
+            <h2 class="section__title">Как нас найти</h2>
+            <div class="contact-info__grid">
+                <div class="contact-info__item">
+                    <img src="desigh/02_Assets/Icons/mark.svg" alt="" class="contact-info__icon">
+                    <div class="contact-info__content">
+                        <h3 class="contact-info__title">Адрес</h3>
+                        <p class="contact-info__text">г. Москва, ул. Примерная д. 123</p>
+                        <p class="contact-info__text">Метро: Маяковская (5 минут пешком)</p>
+                    </div>
+                </div>
+                <div class="contact-info__item">
+                    <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="contact-info__icon">
+                    <div class="contact-info__content">
+                        <h3 class="contact-info__title">Режим работы</h3>
+                        <p class="contact-info__text">Ежедневно: 8:00 - 21:00</p>
+                        <p class="contact-info__text">Без выходных и праздников</p>
+                    </div>
+                </div>
+                <div class="contact-info__item">
+                    <img src="desigh/02_Assets/Icons/documebt.svg" alt="" class="contact-info__icon">
+                    <div class="contact-info__content">
+                        <h3 class="contact-info__title">Контакты</h3>
+                        <p class="contact-info__text">Телефон: +7 (495) 123-45-67</p>
+                        <p class="contact-info__text">Email: info@medikaplus.ru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Станьте частью нашей семьи</h2>
+                <p class="cta__text">Запишитесь на первичный приём и убедитесь в качестве наших услуг</p>
+                <div class="cta__buttons">
+                    <button class="btn btn--primary" onclick="openModal()">Записаться на приём</button>
+                    <a href="tel:+74951234567" class="btn btn--secondary">Позвонить</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal__overlay" onclick="closeModal()"></div>
+        <div class="modal__content">
+            <button class="modal__close" onclick="closeModal()">&times;</button>
+            <h2 class="modal__title">Записаться на приём</h2>
+            <form class="appointment-form" onsubmit="handleSubmit(event)">
+                <input type="text" class="form__input" placeholder="Ваше имя" required>
+                <input type="tel" class="form__input" placeholder="Телефон" required>
+                <input type="email" class="form__input" placeholder="Email">
+                <textarea class="form__textarea" placeholder="Комментарий" rows="3"></textarea>
+                <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__column">
+                    <a href="index.html" class="footer__logo">
+                        <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="footer__logo-image">
+                        <span class="footer__logo-text">Медика+</span>
+                    </a>
+                    <p class="footer__description">Клиника доказательной медицины. Забота о вашем здоровье с 2016 года.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" class="footer__social-link" aria-label="Telegram">TG</a>
+                        <a href="#" class="footer__social-link" aria-label="WhatsApp">WA</a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="uslugi.html">Услуги</a></li>
+                        <li><a href="vrachi.html">Врачи</a></li>
+                        <li><a href="o-nas.html">О нас</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Услуги</h3>
+                    <ul class="footer__links">
+                        <li><a href="uslugi.html">Терапия</a></li>
+                        <li><a href="uslugi.html">Кардиология</a></li>
+                        <li><a href="uslugi.html">Эндокринология</a></li>
+                        <li><a href="uslugi.html">Лабораторная диагностика</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>
+                            <img src="desigh/02_Assets/Icons/mark.svg" alt="" class="footer__icon">
+                            <span>г. Москва, ул. Примерная д. 123</span>
+                        </li>
+                        <li>
+                            <img src="desigh/02_Assets/Icons/clock.svg" alt="" class="footer__icon">
+                            <span>Ежедневно: 8:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@medikaplus.ru">info@medikaplus.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2016-2026 Медика+. Все права защищены.</p>
+                <p class="footer__legal">Лицензия № ЛО-77-01-020123 от 15.03.2016</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

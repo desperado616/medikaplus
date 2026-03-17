@@ -1,0 +1,10 @@
+{
+  "breakpoints": {
+    "mobile": { "min": 0, "max": 767, "priority": "high" },
+    "tablet": { "min": 768, "max": 1023, "priority": "medium" },
+    "desktop": { "min": 1024, "max": 9999, "priority": "primary" }
+  },
+  "approach": "mobile-first",
+  "units": "px",
+  "notes": "Использовать relative units (rem, %) внутри брейкпоинтов для гибкости"
+}

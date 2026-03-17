@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "primary": "#2E7D6D",
+    "primaryHover": "#266A5C",
+    "accent": "#D4AF37",
+    "accentHover": "#C49F27"
+  },
+  "background": {
+    "page": "#F5F0E6",
+    "card": "#FFFFFF",
+    "header": "#FFFFFF"
+  },
+  "text": {
+    "primary": "#1A1A1A",
+    "secondary": "#666666",
+    "inverse": "#FFFFFF",
+    "link": "#2E7D6D"
+  },
+  "status": {
+    "error": "#C62828",
+    "success": "#2E7D6D",
+    "warning": "#ED6C02"
+  },
+  "utility": {
+    "border": "#E0E0E0",
+    "divider": "#EEEEEE",
+    "overlay": "rgba(0,0,0,0.4)"
+  }
+}
