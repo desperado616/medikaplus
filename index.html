@@ -2,11 +2,12 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="Медика+ — клиника доказательной медицины в Москве. 10 лет опыта, 50+ врачей, собственная лаборатория. Запись онлайн 24/7. ☎ +7 (495) 123-45-67">
     <meta name="keywords" content="клиника москва, медицинский центр, врачи москва, анализы, диагностика, лечение, доказательная медицина">
     <meta name="author" content="Медика+">
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2E7D6D">
     
     <!-- Open Graph -->
     <meta property="og:title" content="Медика+ | Клиника доказательной медицины">
@@ -17,12 +18,22 @@
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="desigh/02_Assets/Logo/logo.svg">
     
     <title>Медика+ | Клиника доказательной медицины в Москве</title>
+    
+    <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" as="style">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -34,7 +45,12 @@
                     <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
                     <span class="logo__text">Медика+</span>
                 </a>
-                <nav class="nav">
+                <button class="mobile-menu-toggle" aria-label="Меню" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mobileNav">
                     <a href="index.html" class="nav__link nav__link--active">Главная</a>
                     <a href="uslugi.html" class="nav__link">Услуги</a>
                     <a href="vrachi.html" class="nav__link">Врачи</a>
@@ -71,7 +87,7 @@
                     </div>
                 </div>
                 <div class="hero__image">
-                    <img src="desigh/02_Assets/doctor/doctors.png" alt="Команда врачей Медика+" class="hero__img">
+                    <img src="desigh/02_Assets/doctor/doctors.png" alt="Команда врачей Медика+" class="hero__img" width="600" height="400" loading="eager">
                 </div>
             </div>
         </div>
@@ -217,7 +233,7 @@
             <div class="doctors-preview__grid">
                 <div class="doctor-preview-card">
                     <div class="doctor-preview-card__image">
-                        <img src="desigh/02_Assets/doctor/1.jpg" alt="Иванова Анна Сергеевна">
+                        <img src="desigh/02_Assets/doctor/1.jpg" alt="Иванова Анна Сергеевна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-preview-card__content">
                         <h3 class="doctor-preview-card__name">Иванова Анна Сергеевна</h3>
@@ -227,7 +243,7 @@
                 </div>
                 <div class="doctor-preview-card">
                     <div class="doctor-preview-card__image">
-                        <img src="desigh/02_Assets/doctor/2.jpg" alt="Петров Михаил Александрович">
+                        <img src="desigh/02_Assets/doctor/2.jpg" alt="Петров Михаил Александрович" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-preview-card__content">
                         <h3 class="doctor-preview-card__name">Петров Михаил Александрович</h3>
@@ -237,7 +253,7 @@
                 </div>
                 <div class="doctor-preview-card">
                     <div class="doctor-preview-card__image">
-                        <img src="desigh/02_Assets/doctor/3.jpg" alt="Смирнова Елена Викторовна">
+                        <img src="desigh/02_Assets/doctor/3.jpg" alt="Смирнова Елена Викторовна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-preview-card__content">
                         <h3 class="doctor-preview-card__name">Смирнова Елена Викторовна</h3>
@@ -247,7 +263,7 @@
                 </div>
                 <div class="doctor-preview-card">
                     <div class="doctor-preview-card__image">
-                        <img src="desigh/02_Assets/doctor/4.jpg" alt="Козлов Дмитрий Игоревич">
+                        <img src="desigh/02_Assets/doctor/4.jpg" alt="Козлов Дмитрий Игоревич" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-preview-card__content">
                         <h3 class="doctor-preview-card__name">Козлов Дмитрий Игоревич</h3>
@@ -347,7 +363,7 @@
                     <button class="btn btn--primary" onclick="openModal()">Записаться на чекап</button>
                 </div>
                 <div class="promo-banner__image">
-                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Чекап в Медика+">
+                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Чекап в Медика+" width="600" height="400" loading="lazy">
                 </div>
             </div>
         </div>
@@ -430,6 +446,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

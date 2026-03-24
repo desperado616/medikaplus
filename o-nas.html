@@ -2,15 +2,20 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="О клинике Медика+: наша миссия, ценности, преимущества. 10 лет на рынке медицинских услуг. Лицензии, сертификаты, контакты.">
     <meta name="keywords" content="о клинике, медицинский центр москва, лицензия, доказательная медицина, контакты клиники">
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2E7D6D">
     <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="desigh/02_Assets/Logo/logo.svg">
     <title>О нас | Медика+ | Клиника доказательной медицины</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="css/style.css" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,7 +27,12 @@
                     <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
                     <span class="logo__text">Медика+</span>
                 </a>
-                <nav class="nav">
+                <button class="mobile-menu-toggle" aria-label="Меню" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mobileNav">
                     <a href="index.html" class="nav__link">Главная</a>
                     <a href="uslugi.html" class="nav__link">Услуги</a>
                     <a href="vrachi.html" class="nav__link">Врачи</a>
@@ -61,7 +71,7 @@
                     </p>
                 </div>
                 <div class="about-intro__image">
-                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Команда Медика+">
+                    <img src="desigh/02_Assets/doctor/dc.jpg" alt="Команда Медика+" width="600" height="400" loading="lazy">
                 </div>
             </div>
         </div>
@@ -351,6 +361,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

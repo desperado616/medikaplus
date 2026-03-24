@@ -2,15 +2,20 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="Врачи клиники Медика+: опытные специалисты с многолетним стажем. Терапевты, кардиологи, эндокринологи, неврологи и другие врачи. Запись онлайн.">
     <meta name="keywords" content="врачи москва, терапевт москва, кардиолог москва, эндокринолог, невролог, гинеколог, уролог">
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2E7D6D">
     <link rel="icon" type="image/svg+xml" href="desigh/02_Assets/Logo/logo.svg">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="desigh/02_Assets/Logo/logo.svg">
     <title>Врачи | Медика+ | Клиника доказательной медицины</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="css/style.css" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,7 +27,12 @@
                     <img src="desigh/02_Assets/Logo/logo.svg" alt="Медика+" class="logo__image">
                     <span class="logo__text">Медика+</span>
                 </a>
-                <nav class="nav">
+                <button class="mobile-menu-toggle" aria-label="Меню" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mobileNav">
                     <a href="index.html" class="nav__link">Главная</a>
                     <a href="uslugi.html" class="nav__link">Услуги</a>
                     <a href="vrachi.html" class="nav__link nav__link--active">Врачи</a>
@@ -51,7 +61,7 @@
                 <!-- Doctor Card 1 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/1.jpg" alt="Иванова Анна Сергеевна">
+                        <img src="desigh/02_Assets/doctor/1.jpg" alt="Иванова Анна Сергеевна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Иванова Анна Сергеевна</h3>
@@ -65,7 +75,7 @@
                 <!-- Doctor Card 2 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/2.jpg" alt="Петров Михаил Александрович">
+                        <img src="desigh/02_Assets/doctor/2.jpg" alt="Петров Михаил Александрович" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Петров Михаил Александрович</h3>
@@ -79,7 +89,7 @@
                 <!-- Doctor Card 3 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/3.jpg" alt="Смирнова Елена Викторовна">
+                        <img src="desigh/02_Assets/doctor/3.jpg" alt="Смирнова Елена Викторовна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Смирнова Елена Викторовна</h3>
@@ -93,7 +103,7 @@
                 <!-- Doctor Card 4 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/4.jpg" alt="Козлов Дмитрий Игоревич">
+                        <img src="desigh/02_Assets/doctor/4.jpg" alt="Козлов Дмитрий Игоревич" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Козлов Дмитрий Игоревич</h3>
@@ -107,7 +117,7 @@
                 <!-- Doctor Card 5 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/5.jpg" alt="Новикова Ольга Петровна">
+                        <img src="desigh/02_Assets/doctor/5.jpg" alt="Новикова Ольга Петровна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Новикова Ольга Петровна</h3>
@@ -121,7 +131,7 @@
                 <!-- Doctor Card 6 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/6.jpg" alt="Соколова Мария Андреевна">
+                        <img src="desigh/02_Assets/doctor/6.jpg" alt="Соколова Мария Андреевна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Соколова Мария Андреевна</h3>
@@ -135,7 +145,7 @@
                 <!-- Doctor Card 7 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/7.jpg" alt="Волков Сергей Николаевич">
+                        <img src="desigh/02_Assets/doctor/7.jpg" alt="Волков Сергей Николаевич" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Волков Сергей Николаевич</h3>
@@ -149,7 +159,7 @@
                 <!-- Doctor Card 8 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/8.jpg" alt="Морозова Татьяна Владимировна">
+                        <img src="desigh/02_Assets/doctor/8.jpg" alt="Морозова Татьяна Владимировна" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Морозова Татьяна Владимировна</h3>
@@ -163,7 +173,7 @@
                 <!-- Doctor Card 9 -->
                 <div class="doctor-card">
                     <div class="doctor-card__image">
-                        <img src="desigh/02_Assets/doctor/9.jpg" alt="Лебедев Алексей Юрьевич">
+                        <img src="desigh/02_Assets/doctor/9.jpg" alt="Лебедев Алексей Юрьевич" width="360" height="280" loading="lazy">
                     </div>
                     <div class="doctor-card__content">
                         <h3 class="doctor-card__name">Лебедев Алексей Юрьевич</h3>
@@ -280,6 +290,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

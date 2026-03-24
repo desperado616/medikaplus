@@ -63,6 +63,40 @@ body {
     padding: 0 120px;
 }
 
+/* Mobile Menu */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--text-primary);
+    cursor: pointer;
+    padding: 8px;
+    z-index: 101;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: var(--text-primary);
+    margin: 5px 0;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
 /* Header */
 .header {
     background: rgba(255, 255, 255, 0.95);
@@ -1984,6 +2018,13 @@ img {
     max-width: 100%;
     height: auto;
     display: block;
+    loading: lazy;
+}
+
+/* Responsive Images */
+img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
 }
 
 button {
@@ -2069,5 +2110,764 @@ button {
     * {
         box-shadow: none !important;
         text-shadow: none !important;
+    }
+}
+
+/* ========================================
+   RESPONSIVE STYLES - MOBILE FIRST
+   ======================================== */
+
+/* Tablet: 768px - 1023px */
+@media (max-width: 1023px) {
+    .container {
+        padding: 0 32px;
+    }
+
+    .hero__title {
+        font-size: 36px;
+    }
+
+    .hero__content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero__image {
+        order: -1;
+    }
+
+    .stats__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+
+    .stats__info {
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .services-preview__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-us__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .doctors-preview__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .how-it-works__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .how-it-works__grid::before {
+        display: none;
+    }
+
+    .reviews__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-banner__content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .promo-banner__image {
+        order: -1;
+    }
+
+    .footer__content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+
+    .services__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .doctors__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .values__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advantages__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .licenses__info {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro__content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-intro__image {
+        order: -1;
+    }
+}
+
+/* Mobile: 0 - 767px */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    /* Header Mobile */
+    .header__content {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .logo__text {
+        font-size: 18px;
+    }
+
+    .logo__image {
+        width: 32px;
+        height: 32px;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background: var(--bg-card);
+        flex-direction: column;
+        padding: 80px 24px 24px;
+        gap: 24px;
+        box-shadow: 2px 0 20px rgba(0,0,0,0.1);
+        transition: left 0.3s ease;
+        z-index: 100;
+        overflow-y: auto;
+    }
+
+    .nav.active {
+        left: 0;
+    }
+
+    .nav__link {
+        font-size: 18px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        order: 3;
+    }
+
+    .header__actions {
+        order: 2;
+        gap: 12px;
+    }
+
+    .header__phone {
+        font-size: 14px;
+    }
+
+    .header__actions .btn--primary {
+        padding: 12px 20px;
+        font-size: 14px;
+        min-height: 44px;
+    }
+
+    /* Hero Mobile */
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero__title {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .hero__subtitle {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .hero__buttons {
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .btn {
+        padding: 16px 32px;
+        font-size: 16px;
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .hero__feature {
+        font-size: 14px;
+    }
+
+    /* Stats Mobile */
+    .stats {
+        padding: 48px 0;
+    }
+
+    .stats__grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-bottom: 32px;
+    }
+
+    .stats__number {
+        font-size: 36px;
+    }
+
+    .stats__label {
+        font-size: 14px;
+    }
+
+    .stats__info {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .stats__info-item {
+        font-size: 14px;
+    }
+
+    /* Sections Mobile */
+    .section__title {
+        font-size: 28px;
+        margin-bottom: 32px;
+    }
+
+    .section__subtitle {
+        font-size: 16px;
+        margin-bottom: 32px;
+        margin-top: -16px;
+    }
+
+    /* Services Preview Mobile */
+    .services-preview {
+        padding: 48px 0;
+    }
+
+    .services-preview__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 32px;
+    }
+
+    .service-preview-card {
+        padding: 24px 20px;
+    }
+
+    .service-preview-card__icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 16px;
+    }
+
+    .service-preview-card__title {
+        font-size: 18px;
+    }
+
+    .service-preview-card__text {
+        font-size: 14px;
+    }
+
+    .service-preview-card__price {
+        font-size: 16px;
+    }
+
+    /* Why Us Mobile */
+    .why-us {
+        padding: 48px 0;
+    }
+
+    .why-us__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .why-us-card {
+        padding: 24px;
+    }
+
+    .why-us-card__number {
+        font-size: 36px;
+    }
+
+    .why-us-card__title {
+        font-size: 18px;
+    }
+
+    .why-us-card__text {
+        font-size: 14px;
+    }
+
+    /* Doctors Preview Mobile */
+    .doctors-preview {
+        padding: 48px 0;
+    }
+
+    .doctors-preview__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 32px;
+    }
+
+    .doctor-preview-card__image {
+        height: 240px;
+    }
+
+    .doctor-preview-card__name {
+        font-size: 16px;
+    }
+
+    .doctor-preview-card__specialty {
+        font-size: 14px;
+    }
+
+    .doctor-preview-card__experience {
+        font-size: 13px;
+    }
+
+    /* How It Works Mobile */
+    .how-it-works {
+        padding: 48px 0;
+    }
+
+    .how-it-works__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .step-card {
+        padding: 24px 20px;
+    }
+
+    .step-card__number {
+        width: 64px;
+        height: 64px;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .step-card__title {
+        font-size: 18px;
+    }
+
+    .step-card__text {
+        font-size: 14px;
+    }
+
+    /* Reviews Mobile */
+    .reviews {
+        padding: 48px 0;
+    }
+
+    .reviews__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .review-card {
+        padding: 24px;
+    }
+
+    /* Promo Banner Mobile */
+    .promo-banner {
+        padding: 48px 0;
+    }
+
+    .promo-banner__content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .promo-banner__title {
+        font-size: 28px;
+    }
+
+    .promo-banner__description {
+        font-size: 15px;
+    }
+
+    .promo-banner__list li {
+        font-size: 14px;
+        padding-left: 28px;
+    }
+
+    .promo-banner__price {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .promo-banner__price-old {
+        font-size: 20px;
+    }
+
+    .promo-banner__price-new {
+        font-size: 32px;
+    }
+
+    /* Modal Mobile */
+    .modal__content {
+        padding: 32px 24px;
+        width: 95%;
+    }
+
+    .modal__title {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .form__input,
+    .form__textarea {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    /* Footer Mobile */
+    .footer {
+        padding: 48px 0 24px;
+    }
+
+    .footer__content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-bottom: 32px;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    /* Page Header Mobile */
+    .page-header {
+        padding: 48px 0 32px;
+    }
+
+    .page-header__title {
+        font-size: 32px;
+    }
+
+    .page-header__subtitle {
+        font-size: 16px;
+    }
+
+    /* Services Page Mobile */
+    .services {
+        padding: 32px 0 48px;
+    }
+
+    .services__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-card {
+        padding: 24px;
+    }
+
+    .service-card__title {
+        font-size: 20px;
+    }
+
+    .service-card__price {
+        font-size: 18px;
+    }
+
+    .service-card__list li {
+        font-size: 14px;
+        padding: 6px 0;
+    }
+
+    /* Doctors Page Mobile */
+    .doctors {
+        padding: 32px 0 48px;
+    }
+
+    .doctors__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .doctor-card__image {
+        height: 240px;
+    }
+
+    .doctor-card__content {
+        padding: 20px;
+    }
+
+    .doctor-card__name {
+        font-size: 18px;
+    }
+
+    .doctor-card__specialty {
+        font-size: 15px;
+    }
+
+    .doctor-card__experience {
+        font-size: 13px;
+    }
+
+    .doctor-card__description {
+        font-size: 14px;
+    }
+
+    /* About Page Mobile */
+    .about-intro {
+        padding: 32px 0 48px;
+    }
+
+    .about-intro__content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-intro__title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .about-intro__description {
+        font-size: 15px;
+    }
+
+    .values {
+        padding: 48px 0;
+    }
+
+    .values__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .value-card {
+        padding: 24px 20px;
+    }
+
+    .value-card__icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 20px;
+    }
+
+    .value-card__title {
+        font-size: 18px;
+    }
+
+    .value-card__text {
+        font-size: 14px;
+    }
+
+    .advantages {
+        padding: 48px 0;
+    }
+
+    .advantages__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .advantage-item {
+        padding: 24px;
+    }
+
+    .advantage-item__number {
+        font-size: 36px;
+    }
+
+    .advantage-item__title {
+        font-size: 18px;
+    }
+
+    .advantage-item__text {
+        font-size: 14px;
+    }
+
+    .licenses {
+        padding: 48px 0;
+    }
+
+    .licenses__description {
+        font-size: 15px;
+        margin-bottom: 32px;
+    }
+
+    .licenses__info {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .licenses__item {
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .licenses__icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .licenses__text h3 {
+        font-size: 16px;
+    }
+
+    .licenses__text p {
+        font-size: 13px;
+    }
+
+    .contact-info {
+        padding: 48px 0;
+    }
+
+    .contact-info__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-info__item {
+        padding: 24px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contact-info__icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-info__title {
+        font-size: 18px;
+    }
+
+    .contact-info__text {
+        font-size: 14px;
+    }
+
+    /* CTA Mobile */
+    .cta {
+        padding: 48px 0;
+    }
+
+    .cta__title {
+        font-size: 28px;
+    }
+
+    .cta__text {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .cta__buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* Scroll to Top Mobile */
+    .scroll-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+        font-size: 20px;
+    }
+}
+
+/* Small Mobile: 0 - 374px */
+@media (max-width: 374px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .hero__title {
+        font-size: 24px;
+    }
+
+    .section__title {
+        font-size: 24px;
+    }
+
+    .page-header__title {
+        font-size: 28px;
+    }
+
+    .promo-banner__title {
+        font-size: 24px;
+    }
+
+    .btn {
+        padding: 14px 24px;
+        font-size: 15px;
+    }
+}
+
+/* Large Desktop: 1440px+ */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1600px;
+        padding: 0 140px;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+    .hero {
+        padding: 32px 0;
+    }
+
+    .hero__content {
+        gap: 32px;
+    }
+
+    .nav {
+        padding: 60px 24px 24px;
+    }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    img {
+        image-rendering: -webkit-optimize-contrast;
+    }
+}
+
+/* Dark Mode Support (Optional) */
+@media (prefers-color-scheme: dark) {
+    /* Можно добавить темную тему при необходимости */
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }

@@ -1,0 +1,20 @@
+{
+  "name": "Медика+ | Клиника доказательной медицины",
+  "short_name": "Медика+",
+  "description": "Клиника доказательной медицины в Москве. 10 лет опыта, 50+ врачей, собственная лаборатория.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E6",
+  "theme_color": "#2E7D6D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "desigh/02_Assets/Logo/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "medical"],
+  "lang": "ru"
+}

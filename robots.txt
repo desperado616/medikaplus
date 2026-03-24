@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://medikaplus.ru/sitemap.xml

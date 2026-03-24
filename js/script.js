@@ -1,3 +1,31 @@
+// Mobile Menu Toggle
+function toggleMobileMenu() {
+    const nav = document.getElementById('mobileNav');
+    const toggle = document.querySelector('.mobile-menu-toggle');
+    
+    if (nav && toggle) {
+        nav.classList.toggle('active');
+        toggle.classList.toggle('active');
+        document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+    }
+}
+
+// Close mobile menu when clicking on a link
+document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('.nav__link');
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            const nav = document.getElementById('mobileNav');
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (nav && nav.classList.contains('active')) {
+                nav.classList.remove('active');
+                toggle?.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    });
+});
+
 // Modal functions
 function openModal() {
     const modal = document.getElementById('appointmentModal');
