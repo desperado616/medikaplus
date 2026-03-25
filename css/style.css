@@ -5,6 +5,20 @@
     box-sizing: border-box;
 }
 
+/* Image defaults */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* SVG defaults */
+svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
 :root {
     --primary: #2E7D6D;
     --primary-hover: #266A5C;
@@ -137,6 +151,8 @@ body {
 .logo__image {
     width: 40px;
     height: 40px;
+    flex-shrink: 0;
+    display: block;
     transition: transform 0.3s ease;
 }
 
@@ -381,6 +397,8 @@ body {
 .hero__feature-icon {
     width: 24px;
     height: 24px;
+    flex-shrink: 0;
+    display: block;
 }
 
 .hero__image {
@@ -389,6 +407,8 @@ body {
     box-shadow: 0 20px 60px rgba(0,0,0,0.15);
     animation: fadeInRight 0.6s ease-out;
     position: relative;
+    background: #f0f0f0;
+    aspect-ratio: 3/2;
 }
 
 @keyframes fadeInRight {
@@ -417,7 +437,8 @@ body {
 
 .hero__img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
     display: block;
     transition: transform 0.3s ease;
 }
@@ -501,6 +522,8 @@ body {
 .stats__info-icon {
     width: 24px;
     height: 24px;
+    flex-shrink: 0;
+    display: block;
 }
 
 /* Reviews Section */
@@ -949,6 +972,7 @@ body {
     height: 280px;
     overflow: hidden;
     position: relative;
+    background: #f0f0f0;
 }
 
 .doctor-card__image::after {
@@ -971,6 +995,8 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
+    display: block;
     transition: transform 0.3s ease;
 }
 
@@ -1054,6 +1080,7 @@ select.form__input {
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0,0,0,0.15);
     position: relative;
+    background: #f0f0f0;
 }
 
 .about-intro__image::before {
@@ -1072,6 +1099,7 @@ select.form__input {
 .about-intro__image img {
     width: 100%;
     height: auto;
+    object-fit: cover;
     display: block;
     transition: transform 0.3s ease;
 }
@@ -1133,6 +1161,7 @@ select.form__input {
 .value-card__icon img {
     width: 32px;
     height: 32px;
+    display: block;
     filter: brightness(0) invert(1);
 }
 
@@ -1281,6 +1310,7 @@ select.form__input {
     width: 48px;
     height: 48px;
     flex-shrink: 0;
+    display: block;
 }
 
 .licenses__text h3 {
@@ -1328,6 +1358,7 @@ select.form__input {
     width: 48px;
     height: 48px;
     flex-shrink: 0;
+    display: block;
 }
 
 .contact-info__title {
@@ -1425,6 +1456,7 @@ select.form__input {
 .service-preview-card__icon img {
     width: 32px;
     height: 32px;
+    display: block;
     filter: brightness(0) invert(1);
 }
 
@@ -1539,6 +1571,7 @@ select.form__input {
 .why-us-card__icon img {
     width: 28px;
     height: 28px;
+    display: block;
     filter: brightness(0);
 }
 
@@ -1585,12 +1618,16 @@ select.form__input {
     width: 100%;
     height: 280px;
     overflow: hidden;
+    position: relative;
+    background: #f0f0f0;
 }
 
 .doctor-preview-card__image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
+    display: block;
     transition: transform 0.3s ease;
 }
 
@@ -1811,6 +1848,7 @@ select.form__input {
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0,0,0,0.2);
     position: relative;
+    background: #f0f0f0;
 }
 
 .promo-banner__image::before {
@@ -1829,6 +1867,7 @@ select.form__input {
 .promo-banner__image img {
     width: 100%;
     height: auto;
+    object-fit: cover;
     display: block;
 }
 
@@ -1864,6 +1903,8 @@ select.form__input {
 .footer__logo-image {
     width: 40px;
     height: 40px;
+    flex-shrink: 0;
+    display: block;
 }
 
 .footer__logo-text {
@@ -1947,6 +1988,7 @@ select.form__input {
     width: 20px;
     height: 20px;
     flex-shrink: 0;
+    display: block;
     filter: brightness(0) invert(1);
     opacity: 0.7;
 }
@@ -2018,7 +2060,6 @@ img {
     max-width: 100%;
     height: auto;
     display: block;
-    loading: lazy;
 }
 
 /* Responsive Images */
@@ -2034,7 +2075,21 @@ button {
 
 /* Prevent layout shift */
 img[width][height] {
-    height: auto;
+    aspect-ratio: attr(width) / attr(height);
+}
+
+/* Fix for object-fit in all browsers */
+.hero__img,
+.doctor-card__image img,
+.doctor-preview-card__image img,
+.about-intro__image img,
+.promo-banner__image img {
+    font-family: 'object-fit: cover;';
+    object-fit: cover;
+}
+/* Ensure images don't break layout */
+img {
+    vertical-align: middle;
 }
 
 /* Smooth scrolling */
@@ -2134,6 +2189,11 @@ button {
 
     .hero__image {
         order: -1;
+        aspect-ratio: 16/9;
+    }
+
+    .hero__img {
+        object-fit: cover;
     }
 
     .stats__grid {
@@ -2180,6 +2240,12 @@ button {
         order: -1;
     }
 
+    .promo-banner__image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
     .footer__content {
         grid-template-columns: repeat(2, 1fr);
         gap: 32px;
@@ -2216,6 +2282,12 @@ button {
 
     .about-intro__image {
         order: -1;
+    }
+
+    .about-intro__image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
     }
 }
 
@@ -2435,6 +2507,11 @@ button {
         height: 240px;
     }
 
+    .doctor-preview-card__image img {
+        object-fit: cover;
+        object-position: center;
+    }
+
     .doctor-preview-card__name {
         font-size: 16px;
     }
@@ -2613,6 +2690,11 @@ button {
 
     .doctor-card__image {
         height: 240px;
+    }
+
+    .doctor-card__image img {
+        object-fit: cover;
+        object-position: center;
     }
 
     .doctor-card__content {
